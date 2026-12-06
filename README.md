@@ -16,10 +16,12 @@ goes to a new address that this app doesn't know about until you add it.
 
 | Document | What it covers |
 |---|---|
+| [docs/RUNBOOK.md](docs/RUNBOOK.md) | Start here: recurring tasks, troubleshooting, and step-by-step procedures |
 | [docs/DESIGN.md](docs/DESIGN.md) | Architecture, data flow, and the reasons behind the choices |
 | [docs/SECURITY.md](docs/SECURITY.md) | Threat model, controls, accepted risks |
 | [docs/PLAN.md](docs/PLAN.md) | Milestones and current status |
 | [docs/NODE-SETUP.md](docs/NODE-SETUP.md) | Enabling the private electrs onion service and pairing a phone |
+| [docs/RELEASING.md](docs/RELEASING.md) | Signing, the monthly TestFlight build, and its security model |
 | [Vendor/TorFramework/VENDORED.md](Vendor/TorFramework/VENDORED.md) | Where the Tor library comes from and how to update it |
 | [docs/OPEN-SOURCE.md](docs/OPEN-SOURCE.md) | Checklist for the public repo and the App Store |
 | [PRIVACY.md](PRIVACY.md) | Privacy policy: no data collected |
