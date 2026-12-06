@@ -28,7 +28,7 @@ The E2E mock server computes script hashes with its own Python code, so a mistak
 
 ## M5 checklist (real iPhone)
 
-- [ ] The TestFlight workflow uploads a build, following `RELEASING.md`
+- [x] The TestFlight workflow uploads a build, following `RELEASING.md`
 - [ ] With Developer Mode turned off and the phone restarted, the TestFlight copy opens (an Ad Hoc copy appears not to, which is why this project moved to TestFlight)
 - [ ] Installing the TestFlight copy over the Ad Hoc copy keeps the app's Keychain data
 - [ ] First launch asks for Face ID when saving and when reopening

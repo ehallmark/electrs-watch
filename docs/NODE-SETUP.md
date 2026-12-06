@@ -45,14 +45,16 @@ sudo scripts/06-lock-down.sh
 sudo node-audit
 ```
 
-Expect `0 failed`, then copy the new baseline to your Mac as usual. `audit.sh` currently checks only the Bitcoin onion's key, so consider adding
-`/var/lib/tor/electrs/hs_ed25519_secret_key` and `authorized_clients` to its watched files. That change also catches someone quietly adding a client.
+Expect `0 failed`, then copy the new baseline to your Mac as usual. The audit watches `/var/lib/tor/electrs/hs_ed25519_secret_key` and
+`authorized_clients`, so it also catches someone quietly adding a client. Re-run both commands after any intended change to either.
 
 ## 4. Finish on the phone
 
 Enter the address from `hostname`, then add the addresses you want to watch.
 
 ## Removing a phone
+
+To swap one phone's key for another's, see `docs/RUNBOOK.md`, Replacing the phone's key.
 
 ```sh
 sudo rm /var/lib/tor/electrs/authorized_clients/iphone.auth
